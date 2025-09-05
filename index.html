@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BookNest – Online Library Shelf</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <h1 class="logo">BookNest</h1>
+      <nav>
+        <a href="#">Fiction</a>
+        <a href="#">Non-Fiction</a>
+        <a href="#">Self-Help</a>
+        <a href="#">Tech</a>
+        <a href="#">History</a>
+      </nav>
+    </aside>
+
+    <!-- Main Layout -->
+    <main class="main">
+      <!-- Hero Banner -->
+      <section class="banner">
+        <h2>Welcome back, Reader 📚</h2>
+        <p>Currently Reading: <strong>"Deep Work"</strong> by Cal Newport</p>
+      </section>
+
+      <!-- Books Grid -->
+      <section class="books">
+        <h2>Library Shelf</h2>
+        <div class="grid">
+          <article class="book-card">
+            <div class="cover" aria-label="Book Cover"></div>
+            <h3>The Silent Patient</h3>
+            <p class="author">Alex Michaelides</p>
+            <div class="rating">★★★★☆</div>
+            <span class="tag">Fiction</span>
+          </article>
+
+          <article class="book-card">
+            <div class="cover"></div>
+            <h3>Atomic Habits</h3>
+            <p class="author">James Clear</p>
+            <div class="rating">★★★★★</div>
+            <span class="tag">Self-Help</span>
+          </article>
+
+          <article class="book-card">
+            <div class="cover"></div>
+            <h3>Clean Code</h3>
+            <p class="author">Robert C. Martin</p>
+            <div class="rating">★★★★☆</div>
+            <span class="tag">Tech</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Recommended Reads -->
+      <section class="recommended">
+        <h2>Recommended Reads</h2>
+        <div class="scroll">
+          <div class="rec-card">
+            <div class="cover small"></div>
+            <p>Educated</p>
+          </div>
+          <div class="rec-card">
+            <div class="cover small"></div>
+            <p>Sapiens</p>
+          </div>
+          <div class="rec-card">
+            <div class="cover small"></div>
+            <p>The Pragmatic Programmer</p>
+          </div>
+          <div class="rec-card">
+            <div class="cover small"></div>
+            <p>Ikigai</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
